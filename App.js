@@ -1,0 +1,5 @@
+ const heading2 = React.createElement("h1",{},"Hi this is React element h1")
+ console.log(heading2)
+    const root = ReactDOM.createRoot(document.getElementById("root"))
+    console.log(root)
+    root.render(heading2)
